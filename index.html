@@ -46,7 +46,6 @@
     .header-content { min-height: 74px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
     .logo { display:inline-flex; align-items:center; gap:10px; white-space:nowrap; font: 780 13px/1.2 var(--mono); letter-spacing:.03em; }
     .logo-icon { width:35px; height:35px; display:grid;place-items:center; border-radius:11px; background: rgba(109,230,189,.09); border:1px solid rgba(109,230,189,.3); color:var(--accent);font-weight:900;font-size:15px; }
-    .logo-dot { color: var(--accent); }
     .nav-links { display:flex; gap:29px; align-items:center; }
     .nav-links a { color:#b5c5d2; font-size:12px; font-weight:650; transition:color .2s; }
     .nav-links a:hover { color:var(--accent); }
@@ -74,7 +73,7 @@
     .hero-meta svg {height:15px;width:15px;color:var(--accent);}
     .hero-visual { position:relative; min-width:0; }
     .hero-visual::before {content:"";position:absolute;inset:-38px 0; background:radial-gradient(circle at 57% 47%,rgba(76,170,182,.18),transparent 65%);filter:blur(28px);pointer-events:none;}
-    .terminal {position:relative; border:1px solid #31546a;border-radius:18px;background:linear-gradient(154deg,#142438,#0a1422 75%);box-shadow:var(--shadow),0 0 0 7px rgba(94,159,171,.034);overflow:hidden;transform:rotate(1deg);}
+    .terminal {position:relative; border:1px solid #31546a;border-radius:18px;background:linear-gradient(154deg,#142438,#0a1422 75%);box-shadow:var(--shadow),0 0 0 7px rgba(94,159,171,.034);overflow:hidden;}
     .terminal-top {display:flex;align-items:center;gap:7px; padding:16px 21px;border-bottom:1px solid #263d51;background:rgba(4,15,28,.26);}
     .orb {width:7px;height:7px;border-radius:50%;background:#617990;}
     .orb:nth-child(1){background:#e58687;} .orb:nth-child(2){background:#d7b27a;} .orb:nth-child(3){background:#64c9a7;}
@@ -180,7 +179,7 @@
   </svg>
   <header class="site-header">
     <div class="container header-content">
-      <a class="logo" href="#inicio" aria-label="Volver al inicio"><span class="logo-icon">MR</span><span>Manuel<span class="logo-dot"></span>Ramírez</span></a>
+      <a class="logo" href="#inicio" aria-label="Volver al inicio"><span class="logo-icon">MR</span><span>Manuel Ramírez</span></a>
       <button class="mobile-toggle" type="button" aria-label="Abrir menú" aria-controls="main-nav" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="nav-links" id="main-nav" aria-label="Navegación principal">
         <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#certificaciones">Certificaciones</a><a class="nav-cta" href="#contacto">Contacto ↗</a>
